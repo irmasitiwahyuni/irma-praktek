@@ -1,0 +1,5 @@
+print("irma siti wahyuni")
+print("250115048")
+print("TRPL 1B")
+print("JKB")
+print("coba coba praktek git")
